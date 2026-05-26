@@ -1,0 +1,15 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Notes" %>
+
+<h1>Notes</h1>
+
+<div id="notes">
+  <% @notes.each do |note| %>
+    <%= render partial: "note", locals: { note: note } %>
+    
+    <p>
+      <%= link_to "Show this note", note_path(note) %>
+    </p>
+  <% end %>
+</div>
